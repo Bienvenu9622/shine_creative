@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Build files
+dist/
+build/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Backups
+*.bak
+*~
